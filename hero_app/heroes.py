@@ -19,4 +19,4 @@ def get_hero(name: str) -> dict | None:
 
 def top_heroes(min_rating: int = 4) -> list[str]:
     """Return the names of heroes rated at least min_rating, sorted."""
-    return sorted(n for n, h in HEROES.items() if h["rating"] > min_rating)
+    return sorted(n for n, h in HEROES.items() if h["rating"] >= min_rating)
