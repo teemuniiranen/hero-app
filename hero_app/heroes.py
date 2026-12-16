@@ -2,6 +2,7 @@
 
 HEROES: dict[str, dict] = {
     "teemu": {"city": "Helsinki", "rating": 5},
+    "captain kuopio": {"city": "Kuopio", "rating": 5},
 }
 
 
