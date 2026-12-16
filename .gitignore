@@ -1,6 +1,13 @@
+# Python
 .venv/
 __pycache__/
-.pytest_cache/
 *.pyc
+.pytest_cache/
+
+# Tool and agent folders (Strands Box, uv cache, Kiro)
 .box/
 .cache/
+.kiro/
+
+# macOS
+.DS_Store
