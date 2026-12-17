@@ -21,7 +21,8 @@ Fork this repository before you try it: the agent pushes to it.
 ## Run the tests
 
 ```bash
-uv run pytest
+uv sync --managed-python
+.venv/bin/pytest
 ```
 
-Inside the box, the tests run through the box tool `herotest` (`hero-pytest -m pytest`) instead. The temporal policy that gates `git commit` and `git push` keys on that tool's exit status.
+Inside the box the agent runs the same `.venv/bin/pytest`. The box can't write `.venv`, so build it on the host first. The temporal policy that gates `git commit` and `git push` keys on that program's exit status.
