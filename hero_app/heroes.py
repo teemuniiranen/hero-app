@@ -67,6 +67,6 @@ def get_hero(name: str) -> dict | None:
 def top_heroes(min_rating: int = 4) -> list[str]:
     """Return the names of heroes rated at least min_rating, sorted."""
     rows = _db().execute(
-        "SELECT name FROM heroes WHERE rating > ? ORDER BY name", [min_rating]
+        "SELECT name FROM heroes WHERE rating >= ? ORDER BY name", [min_rating]
     ).fetchall()
     return [r[0] for r in rows]
